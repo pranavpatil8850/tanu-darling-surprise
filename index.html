@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eadcf8" />
+    <title>For My Tanu Darling 💜</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="floating-petals" id="petals"></div>
+
+    <main class="container">
+      <!-- Welcome -->
+      <section class="welcome-card" id="welcomeScreen">
+        <div class="welcome-flower">🌷</div>
+
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>
+          Heyyy, My<br />
+          <span>Tanu Darling 💜</span>
+        </h1>
+
+        <p class="intro">
+          I have something special for you. A little piece of my heart, wrapped
+          in flowers and love.
+        </p>
+        <div class="music-section">
+          <button id="musicBtn" class="music-btn">🎶 Play Tum Se Hi</button>
+
+          <audio id="backgroundMusic" loop>
+            <source src="tum-se-hi.mp3" type="audio/mpeg" />
+          </audio>
+        </div>
+        <div class="decoration">✨ 🌷 💜 🌷 ✨</div>
+
+        <button id="openBtn">Create Your Bouquet 💌</button>
+
+        <p class="footer">Made with endless love by Pranav ❤️</p>
+      </section>
+
+      <!-- Bouquet creation -->
+      <section class="bouquet-screen" id="bouquetScreen">
+        <p class="eyebrow">HANDMADE WITH LOVE</p>
+
+        <h1 id="bouquetHeading">A little something <span>for you...</span></h1>
+
+        <p class="status" id="statusMessage">
+          Let's create something beautiful.
+        </p>
+
+        <div class="bouquet-stage" id="bouquetStage">
+          <svg
+            id="flowerBouquet"
+            viewBox="0 0 400 430"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-label="A handmade bouquet of seven purple tulips"
+          >
+            <defs>
+              <linearGradient id="stemGradient" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#39734C" />
+                <stop offset=".5" stop-color="#91BD80" />
+                <stop offset="1" stop-color="#39734C" />
+              </linearGradient>
+
+              <linearGradient id="flowerGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F1D9FF" />
+                <stop offset=".45" stop-color="#C395E5" />
+                <stop offset="1" stop-color="#8751B7" />
+              </linearGradient>
+
+              <linearGradient id="flowerLight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#F6E6FF" />
+                <stop offset="1" stop-color="#B783DC" />
+              </linearGradient>
+
+              <linearGradient id="paperGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F5E9FF" />
+                <stop offset=".5" stop-color="#D9B9F0" />
+                <stop offset="1" stop-color="#B78BD6" />
+              </linearGradient>
+
+              <linearGradient id="ribbonGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F0D5FF" />
+                <stop offset="1" stop-color="#9562BF" />
+              </linearGradient>
+
+              <g id="roseShape">
+                <path
+                  d="M0 28 C-32 28 -42 5 -32 -17 C-24 -38 -5 -35 0 -28 C14 -43 37 -27 37 -7 C42 15 22 32 0 28Z"
+                  fill="#D982A2"
+                  stroke="#B96587"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M0 23 C-24 23 -32 4 -23 -14 C-15 -29 -3 -24 0 -20 C13 -32 28 -16 26 -1 C26 15 14 25 0 23Z"
+                  fill="#F4BBD0"
+                />
+                <path
+                  d="M0 17 C-17 15 -19 0 -10 -12 C-3 -19 4 -15 7 -10 C19 -14 20 1 13 11 C9 17 3 19 0 17Z"
+                  fill="#D97D9E"
+                />
+                <path
+                  d="M-4 7 C-8 -1 0 -10 7 -5 C14 0 7 11 0 10"
+                  fill="none"
+                  stroke="#FFE5ED"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M-23 -12 Q-15 -26 -5 -25"
+                  fill="none"
+                  stroke="#FFE6EF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </g>
+            </defs>
+
+            <!-- BACK OF WRAPPING PAPER -->
+            <g class="paper-back">
+              <path
+                d="M100 220 L195 265 L300 220 L267 405 L195 420 L128 405Z"
+                fill="url(#paperGradient)"
+                stroke="#A77BCB"
+                stroke-width="2"
+              />
+            </g>
+
+            <!-- STEMS -->
+            <g
+              class="stems"
+              fill="none"
+              stroke="url(#stemGradient)"
+              stroke-width="6"
+              stroke-linecap="round"
+            >
+              <path d="M195 365 Q125 230 65 95" />
+              <path d="M195 365 Q145 220 115 65" />
+              <path d="M195 365 Q175 200 165 35" />
+              <path d="M195 365 Q215 200 235 50" />
+              <path d="M195 365 Q270 230 315 100" />
+              <path d="M195 365 Q105 270 105 165" />
+              <path d="M195 365 Q285 270 285 165" />
+            </g>
+
+            <!-- LEAVES -->
+            <g class="leaves">
+              <path
+                d="M178 305 Q100 220 80 270 Q105 325 178 305Z"
+                fill="#79AC7A"
+                stroke="#4B8155"
+                stroke-width="2"
+              />
+
+              <path
+                d="M198 320 Q250 220 288 258 Q275 310 198 320Z"
+                fill="#91BD85"
+                stroke="#4B8155"
+                stroke-width="2"
+              />
+
+              <path
+                d="M160 275 Q95 205 80 232 Q100 280 160 275Z"
+                fill="#6F9F70"
+                stroke="#4B8155"
+                stroke-width="2"
+              />
+
+              <path
+                d="M220 280 Q280 200 300 232 Q280 278 220 280Z"
+                fill="#85B77E"
+                stroke="#4B8155"
+                stroke-width="2"
+              />
+
+              <path
+                d="M180 345 Q125 290 110 322 Q135 360 180 345Z"
+                fill="#9BC68E"
+                stroke="#4B8155"
+                stroke-width="2"
+              />
+            </g>
+
+            <!-- FULL LUXURY ROSE BOUQUET -->
+
+            <g
+              class="flower flower-one"
+              transform="translate(75 100) scale(.85)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-two"
+              transform="translate(125 75) scale(.95)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-three"
+              transform="translate(180 65) scale(1.05)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-four"
+              transform="translate(235 75) scale(.95)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-five"
+              transform="translate(290 100) scale(.85)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-six"
+              transform="translate(55 150) scale(.8)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-seven"
+              transform="translate(110 145) scale(.9)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-eight"
+              transform="translate(165 130) scale(.9)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-nine"
+              transform="translate(220 140) scale(.95)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-ten"
+              transform="translate(275 145) scale(.9)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-eleven"
+              transform="translate(330 150) scale(.8)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-twelve"
+              transform="translate(145 195) scale(.8)"
+            >
+              <use href="#roseShape" />
+            </g>
+            <g
+              class="flower flower-thirteen"
+              transform="translate(250 195) scale(.8)"
+            >
+              <use href="#roseShape" />
+            </g>
+
+            <!-- MOGRA CLUSTERS -->
+
+            <g class="flower flower-fourteen" transform="translate(90 195)">
+              <g fill="#FFFDFB" stroke="#E7D9E8" stroke-width="1">
+                <circle cx="0" cy="0" r="9" />
+                <circle cx="-10" cy="-8" r="8" />
+                <circle cx="10" cy="-8" r="8" />
+                <circle cx="-11" cy="8" r="8" />
+                <circle cx="11" cy="8" r="8" />
+                <circle cx="0" cy="-15" r="8" />
+              </g>
+              <circle r="3" fill="#EBCB83" />
+            </g>
+
+            <g class="flower flower-fifteen" transform="translate(165 215)">
+              <g fill="#FFFDFB" stroke="#E7D9E8" stroke-width="1">
+                <circle cx="0" cy="0" r="9" />
+                <circle cx="-10" cy="-8" r="8" />
+                <circle cx="10" cy="-8" r="8" />
+                <circle cx="-11" cy="8" r="8" />
+                <circle cx="11" cy="8" r="8" />
+                <circle cx="0" cy="-15" r="8" />
+              </g>
+              <circle r="3" fill="#EBCB83" />
+            </g>
+
+            <g class="flower flower-sixteen" transform="translate(235 215)">
+              <g fill="#FFFDFB" stroke="#E7D9E8" stroke-width="1">
+                <circle cx="0" cy="0" r="9" />
+                <circle cx="-10" cy="-8" r="8" />
+                <circle cx="10" cy="-8" r="8" />
+                <circle cx="-11" cy="8" r="8" />
+                <circle cx="11" cy="8" r="8" />
+                <circle cx="0" cy="-15" r="8" />
+              </g>
+              <circle r="3" fill="#EBCB83" />
+            </g>
+
+            <g class="flower flower-seventeen" transform="translate(310 195)">
+              <g fill="#FFFDFB" stroke="#E7D9E8" stroke-width="1">
+                <circle cx="0" cy="0" r="9" />
+                <circle cx="-10" cy="-8" r="8" />
+                <circle cx="10" cy="-8" r="8" />
+                <circle cx="-11" cy="8" r="8" />
+                <circle cx="11" cy="8" r="8" />
+                <circle cx="0" cy="-15" r="8" />
+              </g>
+              <circle r="3" fill="#EBCB83" />
+            </g>
+
+            <!-- LEFT PAPER FOLD -->
+            <g class="paper-left">
+              <path
+                d="M100 220 L195 265 L135 405 L75 285Z"
+                fill="#F3E5FC"
+                stroke="#B28BCF"
+                stroke-width="2"
+              />
+              <path
+                d="M100 230 L165 380"
+                stroke="#FFFFFF"
+                stroke-width="2"
+                opacity=".5"
+              />
+            </g>
+
+            <!-- RIGHT PAPER FOLD -->
+            <g class="paper-right">
+              <path
+                d="M300 220 L195 265 L267 405 L330 285Z"
+                fill="#C6A1E1"
+                stroke="#A77BCB"
+                stroke-width="2"
+              />
+              <path
+                d="M290 240 L225 380"
+                stroke="#F8E9FF"
+                stroke-width="2"
+                opacity=".5"
+              />
+            </g>
+
+            <!-- RIBBON TAILS -->
+            <g class="ribbon-tails">
+              <path
+                d="M190 315 L155 370 L185 350 L198 370 L205 315Z"
+                fill="#AA7ACB"
+                stroke="#8653AD"
+                stroke-width="2"
+              />
+              <path
+                d="M205 315 L238 370 L208 350 L195 370Z"
+                fill="#C29ADD"
+                stroke="#8653AD"
+                stroke-width="2"
+              />
+            </g>
+
+            <!-- RIBBON BOW -->
+            <g class="ribbon-bow">
+              <path
+                d="M195 310 Q125 250 125 292 Q120 330 195 320Z"
+                fill="url(#ribbonGradient)"
+                stroke="#9663B8"
+                stroke-width="3"
+              />
+
+              <path
+                d="M195 310 Q265 250 265 292 Q270 330 195 320Z"
+                fill="url(#ribbonGradient)"
+                stroke="#9663B8"
+                stroke-width="3"
+              />
+
+              <ellipse
+                cx="195"
+                cy="313"
+                rx="13"
+                ry="12"
+                fill="#F1D8FF"
+                stroke="#9663B8"
+                stroke-width="3"
+              />
+            </g>
+
+            <!-- FINAL SPARKLES -->
+            <g class="final-sparkles" fill="#FFFFFF">
+              <path
+                d="M45 180 L51 197 L68 203 L51 209 L45 226 L39 209 L22 203 L39 197Z"
+              />
+              <path
+                d="M350 180 L356 197 L373 203 L356 209 L350 226 L344 209 L327 203 L344 197Z"
+              />
+              <path
+                d="M195 8 L200 23 L215 28 L200 33 L195 48 L190 33 L175 28 L190 23Z"
+              />
+              <circle cx="85" cy="310" r="4" />
+              <circle cx="320" cy="310" r="4" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="bouquet-message" id="loveMessage">
+          <h2>For my favourite person ❤️</h2>
+
+          <p>
+            If I could collect every beautiful flower in this world, I would
+            still want to give them all to you. You deserve endless happiness.
+          </p>
+
+          <p class="signature">With all my love, Pranav ❤️</p>
+        </div>
+
+        <div class="love-letter-section">
+          <button id="loveLetterBtn" class="love-letter-btn">
+            💌 Open My Love Letter
+          </button>
+
+          <div id="loveLetter" class="love-letter hidden">
+            <h2>To My Dearest Tanu Darling 💜</h2>
+            <p>
+              My love, every flower in this bouquet reminds me of how special
+              you are to me. You make my ordinary days beautiful, and I'm so
+              lucky to have you in my life.
+            </p>
+            <p>
+              No matter what, always remember that you are loved, appreciated,
+              and precious to me. ❤️
+            </p>
+            <p class="letter-signature">Forever yours 💜</p>
+          </div>
+
+          <!-- OUR FAVOURITE MEMORIES -->
+          <section class="memories-section">
+            <h2>Our Little World 📸💜</h2>
+            <p>Every picture holds a little piece of my heart.</p>
+
+            <div class="memories-gallery">
+              <div class="memory-card">
+                <img src="./memories/memory1.jpeg" alt="Our memory 1" />
+                <p>My favourite moments ❤️</p>
+              </div>
+
+              <div class="memory-card">
+                <img src="./memories/memory2.jpeg" alt="Our memory 2" />
+                <p>Happiness looks like us 💜</p>
+              </div>
+
+              <div class="memory-card">
+                <img src="./memories/memory3.jpeg" alt="Our memory 3" />
+                <p>Little moments, big feelings 🥹</p>
+              </div>
+
+              <div class="memory-card">
+                <img src="./memories/memory4.jpeg" alt="Our memory 4" />
+                <p>Forever my favourite person ❤️</p>
+              </div>
+
+              <div class="memory-card">
+                <img src="./memories/memory5.jpeg" alt="Our memory 5" />
+                <p>A memory to treasure 💕</p>
+              </div>
+
+              <div class="memory-card">
+                <img src="./memories/memory6.jpeg" alt="Our memory 6" />
+                <p>More memories with you ✨</p>
+              </div>
+
+              <div class="memory-card">
+                <img src="./memories/memory7.jpeg" alt="Our memory 7" />
+                <p>Just you and me 💜</p>
+              </div>
+            </div>
+
+            <!-- SECRET HEART MESSAGE -->
+            <section class="secret-section">
+              <h2>A Little Secret for You 💗</h2>
+              <p>There's something I want you to know...</p>
+
+              <button id="secretBtn" class="secret-heart">❤️</button>
+
+              <div id="secretMessage" class="secret-message hidden">
+                <h3>My Dearest Tanu Darling 💜</h3>
+                <p>
+                  If I could choose one person to make memories with over and
+                  over again, it would always be you. You are my favourite part
+                  of every day. ❤️
+                </p>
+                <p>I'm so lucky to have you. 🥹</p>
+              </div>
+            </section>
+          </section>
+        </div>
+        <button class="replay-button" id="replayBtn">Create Again 🌷</button>
+
+        <p class="footer">A little bouquet, a whole lot of love. 💜</p>
+
+        <!-- FINAL SURPRISE BUTTON -->
+        <div class="final-surprise-trigger">
+          <button id="finalSurpriseBtn" class="final-surprise-btn">
+            💌 One Last Thing...
+          </button>
+        </div>
+
+        <!-- FINAL SURPRISE MESSAGE -->
+        <section class="final-surprise hidden" id="finalSurprise">
+          <div class="final-heart">💜</div>
+
+          <h2>One Last Thing, Tanu...</h2>
+
+          <p>
+            If I had to choose again, in every lifetime, in every universe, I
+            would still choose you.
+          </p>
+
+          <h3>You are my favourite person. Always. ❤️</h3>
+
+          <p class="final-signature">With all my love, Pranav 💌</p>
+
+          <div class="final-decoration">∞ 💗 ∞</div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
